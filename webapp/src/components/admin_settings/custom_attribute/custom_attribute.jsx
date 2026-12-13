@@ -224,7 +224,7 @@ export default class CustomAttribute extends React.Component {
 const styles = {
     attributeRow: {
         margin: '12px 0',
-        borderBottom: '1px solid #ccc',
+        borderBottom: '1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24)',
         padding: '4px 0 12px',
     },
     deleteIcon: {

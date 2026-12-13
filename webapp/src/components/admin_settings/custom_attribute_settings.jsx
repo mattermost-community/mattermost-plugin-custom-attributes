@@ -147,7 +147,7 @@ export default class CustomAttributesSettings extends React.Component {
 const styles = {
     alertDiv: {
         borderRadius: '4px',
-        backgroundColor: 'rgba(0, 0, 0, .04)',
+        backgroundColor: 'rgba(var(--center-channel-color-rgb, 0, 0, 0), .04)',
         padding: '12px',
         margin: '8px 0',
     },

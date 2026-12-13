@@ -4,6 +4,8 @@ import PropTypes from 'prop-types';
 import debounce from 'lodash/debounce';
 import AsyncSelect from 'react-select/async';
 
+import {selectStyles} from '../select_styles';
+
 // TeamsInput searches and selects teams displayed by display_name.
 // Teams prop can handle the team object or strings directly if the team object is not available.
 // Returns the selected team ids in the `OnChange` value parameter.
@@ -68,15 +70,8 @@ export default class TeamsInput extends React.PureComponent {
                 placeholder={this.props.placeholder}
                 value={this.props.teams}
                 components={{DropdownIndicator: () => null, IndicatorSeparator: () => null}}
-                styles={customStyles}
+                styles={selectStyles}
             />
         );
     }
 }
-
-const customStyles = {
-    control: (provided) => ({
-        ...provided,
-        minHeight: 34,
-    }),
-};
